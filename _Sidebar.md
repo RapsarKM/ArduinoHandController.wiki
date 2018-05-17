@@ -4,5 +4,5 @@
 * [How to Use](https://github.com/RapsarKM/ArduinoHandController/wiki/How-to-use)
 * [Video Demo](https://github.com/RapsarKM/ArduinoHandController/wiki/Video-Demo)
 * [Conclusion](https://github.com/RapsarKM/ArduinoHandController/wiki/Conclusion)
-* [Refrences](https://github.com/RapsarKM/ArduinoHandController/wiki/Refrences)
+* [References](https://github.com/RapsarKM/ArduinoHandController/wiki/References)
 

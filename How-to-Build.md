@@ -1,1 +1,3 @@
-d
+![Flex Sensor Gloves and Circuitry](https://i.imgur.com/qfvo1IO.png)
+
+Duplicate the circuit above for the flex sensor gloves. This uses 5 10kΩ resistors, one for each flex sensor. Pins used are the corresponding pins in the code. Each flex sensor has a different straight and 90° resistance, in order to insure accurate results, record the resistance between the two pins when the sensor is straight and bent at 90°, this will go in as the straight and bent resistance, respectively, in the code. The flex sensor pins are relatively small and may need to be soldered in order to insure the connection. Since the flex sensors only work bent in one direction, a good method of attaching to the glove is the ink facing out on the knuckle side of the fingers. 
